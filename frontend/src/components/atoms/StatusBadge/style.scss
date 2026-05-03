@@ -1,0 +1,25 @@
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+
+  &--open {
+    background-color: $royal-light-blue;
+    color: $royal-navy-blue;
+  }
+
+  &--in_progress {
+    background-color: $orange-bg;
+    color: $orange-outburst;
+  }
+
+  &--resolved {
+    background-color: $green-bg;
+    color: $liberty-green;
+  }
+}

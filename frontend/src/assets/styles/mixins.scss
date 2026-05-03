@@ -1,0 +1,11 @@
+@mixin for-desktop {
+  @media (max-width: 1020px) {
+    @content;
+  }
+}
+
+@mixin for-mobile {
+  @media (max-width: 640px) {
+    @content;
+  }
+}

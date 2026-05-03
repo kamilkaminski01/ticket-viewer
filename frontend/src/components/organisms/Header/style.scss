@@ -1,0 +1,55 @@
+.header {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  background-color: $snow;
+  border-bottom: 1px solid $winter-haven;
+  z-index: 10;
+
+  &__inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 16px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+  }
+
+  &__brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  &__logo {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    background-color: $royal-navy-blue;
+    color: $snow;
+    font-weight: 700;
+    font-size: 14px;
+    letter-spacing: 0.04em;
+  }
+
+  &__title {
+    font-size: 16px;
+    font-weight: 700;
+    color: $midnight-express;
+  }
+
+  &__tagline {
+    font-size: 13px;
+    color: $blue-cloud;
+  }
+
+  @include for-mobile {
+    &__tagline {
+      display: none;
+    }
+  }
+}

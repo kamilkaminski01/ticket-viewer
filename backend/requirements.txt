@@ -1,0 +1,17 @@
+alembic==1.13.2
+black==23.7.0
+fastapi==0.115.0
+flake8==6.0.0
+isort==5.10.1
+mypy==1.4.1
+h2==4.1.0
+openai==1.59.7
+psycopg2-binary==2.9.10
+pydantic==2.9.2
+pydantic-settings==2.5.2
+pytest==8.3.3
+pytest-asyncio==0.24.0
+SQLAlchemy==2.0.35
+click==8.1.7
+typer==0.15.1
+uvicorn==0.32.0

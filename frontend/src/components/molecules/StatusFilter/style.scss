@@ -1,0 +1,37 @@
+.status-filter {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px;
+  background-color: $snow;
+  border: 1px solid $winter-haven;
+  border-radius: 10px;
+
+  &__option {
+    padding: 8px 14px;
+    background-color: transparent;
+    border: none;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    color: $blue-cloud;
+    cursor: pointer;
+    transition:
+      background-color 0.15s ease,
+      color 0.15s ease;
+
+    &:hover:not(&--active) {
+      color: $midnight-express;
+      background-color: $chefs-hat;
+    }
+
+    &--active {
+      background-color: $royal-navy-blue;
+      color: $snow;
+    }
+  }
+
+  @include for-mobile {
+    flex-wrap: wrap;
+  }
+}
